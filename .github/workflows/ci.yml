@@ -67,5 +67,5 @@ jobs:
     #    file: ./coverage.xml
     #    fail_ci_if_error: true
 
-    - name: PhpStan static analysis
+    - name: PhpStan static Analysis
       run: vendor/bin/phpstan analyse
