@@ -69,3 +69,9 @@ jobs:
 
     - name: PhpStan static Analysis
       run: vendor/bin/phpstan analyse
+
+    - name: PHP CS Fixer
+      run: vendor/bin/php-cs-fixer fix --dry-run --diff
+
+    - name: Security Check
+      run: symfony check:security
