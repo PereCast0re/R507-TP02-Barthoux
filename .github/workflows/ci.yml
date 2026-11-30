@@ -29,6 +29,7 @@ jobs:
         php-version: '8.2'
         extensions: mbstring, xml, ctype, iconv, intl, pdo, pdo_mysql, dom
         coverage: xdebug
+        tools: symfony-cli
 
     #- name: Validate composer.json and composer.lock
     #  run: composer validate --strict
