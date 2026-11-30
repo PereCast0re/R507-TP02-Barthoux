@@ -39,7 +39,7 @@ jobs:
 
     - name: Setup test database
       env:
-        DATABASE_URL: mysql://symfony:symfony@localhost:3306/symfony_test
+        DATABASE_URL: mysql://symfony:symfony@127.0.0.1:3306/symfony_test
       run: 
         php bin/console doctrine:database:create --if-not-exists --env=test
 
@@ -51,7 +51,7 @@ jobs:
 
     - name: Execute fixtures
       env:
-        DATABASE_URL: mysql://symfony:symfony@localhost:3306/symfony_test
+        DATABASE_URL: mysql://symfony:symfony@127.0.0.1:3306/symfony_test
       run: 
         php bin/console doctrine:fixtures:load --no-interaction --env=test
 
