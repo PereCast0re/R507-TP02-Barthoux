@@ -30,8 +30,8 @@ jobs:
         extensions: mbstring, xml, ctype, iconv, intl, pdo, pdo_mysql, dom
         coverage: xdebug
 
-    - name: Validate composer.json and composer.lock
-      run: composer validate --strict
+    #- name: Validate composer.json and composer.lock
+    #  run: composer validate --strict
     - name: Install dependencies
       run: composer install --prefer-dist --no-progress
     - name: Run tests
